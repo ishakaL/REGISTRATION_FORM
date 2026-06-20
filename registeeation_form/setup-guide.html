@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Guide - Qur'anic Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+    <!-- Navigation Bar -->
+    <nav class="bg-green-700 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="text-white text-2xl font-bold">📖</div>
+                <h1 class="text-white text-2xl font-bold">Setup Guide</h1>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-12">
+        <!-- Welcome Card -->
+        <div class="bg-gradient-to-r from-green-600 to-green-700 rounded-lg p-8 text-white mb-10 shadow-lg">
+            <h1 class="text-4xl font-bold mb-4">🎉 Welcome to Qur'anic Portal Setup</h1>
+            <p class="text-lg text-green-100">
+                Complete these steps to get your system running in minutes
+            </p>
+        </div>
+
+        <!-- Setup Steps -->
+        <div class="space-y-6">
+            <!-- Step 1 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg p-6 border-l-4 border-blue-500">
+                <div class="flex items-start gap-4">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center font-bold flex-shrink-0">
+                        1
+                    </div>
+                    <div class="flex-1">
+                        <h2 class="text-2xl font-bold text-white mb-2">Start XAMPP</h2>
+                        <p class="text-gray-300 mb-3">Start Apache and MySQL services</p>
+                        <div class="bg-slate-700 rounded p-4 font-mono text-sm text-gray-200">
+                            <p>✓ Open XAMPP Control Panel</p>
+                            <p>✓ Click "Start" for Apache</p>
+                            <p>✓ Click "Start" for MySQL</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg p-6 border-l-4 border-purple-500">
+                <div class="flex items-start gap-4">
+                    <div class="bg-purple-600 text-white rounded-full w-12 h-12 flex items-center justify-center font-bold flex-shrink-0">
+                        2
+                    </div>
+                    <div class="flex-1">
+                        <h2 class="text-2xl font-bold text-white mb-2">Create Database</h2>
+                        <p class="text-gray-300 mb-3">Open PHPMyAdmin and run the SQL script</p>
+                        <div class="bg-slate-700 rounded p-4 font-mono text-sm text-gray-200 space-y-2">
+                            <p>1. Go to: <span class="text-green-400">http://localhost/phpmyadmin</span></p>
+                            <p>2. Click on "SQL" tab</p>
+                            <p>3. Copy contents of <span class="text-green-400">database.sql</span> file</p>
+                            <p>4. Paste and click "Go"</p>
+                            <p>5. Database created! ✓</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg p-6 border-l-4 border-green-500">
+                <div class="flex items-start gap-4">
+                    <div class="bg-green-600 text-white rounded-full w-12 h-12 flex items-center justify-center font-bold flex-shrink-0">
+                        3
+                    </div>
+                    <div class="flex-1">
+                        <h2 class="text-2xl font-bold text-white mb-2">Verify Configuration</h2>
+                        <p class="text-gray-300 mb-3">Check database connection settings</p>
+                        <div class="bg-slate-700 rounded p-4 font-mono text-sm text-gray-200 space-y-2">
+                            <p>File: <span class="text-green-400">config/db.php</span></p>
+                            <p>Default settings:</p>
+                            <p class="ml-4">• Host: <span class="text-blue-400">localhost</span></p>
+                            <p class="ml-4">• User: <span class="text-blue-400">root</span></p>
+                            <p class="ml-4">• Password: (empty)</p>
+                            <p class="ml-4">• Database: <span class="text-blue-400">quranic_memorization</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg p-6 border-l-4 border-yellow-500">
+                <div class="flex items-start gap-4">
+                    <div class="bg-yellow-600 text-white rounded-full w-12 h-12 flex items-center justify-center font-bold flex-shrink-0">
+                        4
+                    </div>
+                    <div class="flex-1">
+                        <h2 class="text-2xl font-bold text-white mb-2">Access Your Portal</h2>
+                        <p class="text-gray-300 mb-3">Open your browser and test the system</p>
+                        <div class="bg-slate-700 rounded p-4 space-y-3">
+                            <div>
+                                <p class="text-gray-400 text-sm">Public Access:</p>
+                                <p class="text-green-400 font-mono">http://localhost/registeeation_form/</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-400 text-sm">Student Registration:</p>
+                                <p class="text-green-400 font-mono">http://localhost/registeeation_form/register.php</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-400 text-sm">Admin Panel:</p>
+                                <p class="text-green-400 font-mono">http://localhost/registeeation_form/admin/login.php</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg p-6 border-l-4 border-pink-500">
+                <div class="flex items-start gap-4">
+                    <div class="bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center font-bold flex-shrink-0">
+                        5
+                    </div>
+                    <div class="flex-1">
+                        <h2 class="text-2xl font-bold text-white mb-2">Login to Admin Panel</h2>
+                        <p class="text-gray-300 mb-3">Test admin authentication</p>
+                        <div class="bg-slate-700 rounded p-4 space-y-3">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <p class="text-gray-400 text-sm">Username:</p>
+                                    <p class="text-green-400 font-mono font-bold">admin</p>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Password:</p>
+                                    <p class="text-green-400 font-mono font-bold">admin123</p>
+                                </div>
+                            </div>
+                            <p class="text-yellow-400 text-sm mt-3">
+                                ⚠️ Change password immediately in production!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Test Section -->
+        <div class="bg-slate-800 rounded-lg shadow-lg p-8 mt-10 border border-slate-700">
+            <h2 class="text-2xl font-bold text-white mb-6">✅ Quick Test Checklist</h2>
+            <div class="space-y-3">
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>XAMPP Apache and MySQL running</span>
+                </div>
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>Database created in PHPMyAdmin</span>
+                </div>
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>Portal homepage loads successfully</span>
+                </div>
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>Student registration form displays</span>
+                </div>
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>Admin login page accessible</span>
+                </div>
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>Admin dashboard loads after login</span>
+                </div>
+                <div class="flex items-center gap-3 text-gray-300">
+                    <input type="checkbox" class="w-5 h-5 accent-green-600">
+                    <span>Student list displays in admin panel</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="bg-slate-800 rounded-lg shadow-lg p-8 mt-10 border border-slate-700">
+            <h2 class="text-2xl font-bold text-white mb-6">🚀 System Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-xl font-bold text-green-400 mb-3">Public Portal</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>✓ Student registration form</li>
+                        <li>✓ Form validation (JS + PHP)</li>
+                        <li>✓ Success confirmation page</li>
+                        <li>✓ Responsive design</li>
+                        <li>✓ Age verification (18+)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-green-400 mb-3">Admin Panel</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>✓ Secure login system</li>
+                        <li>✓ Dashboard with statistics</li>
+                        <li>✓ Student management table</li>
+                        <li>✓ Approve/Reject students</li>
+                        <li>✓ Payment status tracking</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-green-400 mb-3">Database</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>✓ MySQL structure with indexes</li>
+                        <li>✓ Prepared statements</li>
+                        <li>✓ Automatic timestamps</li>
+                        <li>✓ Status tracking</li>
+                        <li>✓ Payment management</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-green-400 mb-3">Security</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>✓ SQL injection prevention</li>
+                        <li>✓ Session authentication</li>
+                        <li>✓ Password hashing</li>
+                        <li>✓ Input sanitization</li>
+                        <li>✓ CSRF protection ready</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Support Section -->
+        <div class="bg-gradient-to-r from-blue-600 to-purple-700 rounded-lg p-8 mt-10 text-white">
+            <h2 class="text-2xl font-bold mb-4">🆘 Need Help?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="font-bold mb-2">Common Issues:</h3>
+                    <ul class="text-sm space-y-1">
+                        <li>• Database not found → Run database.sql</li>
+                        <li>• Can't connect → Check config/db.php</li>
+                        <li>• Form not submitting → Check PHP version</li>
+                        <li>• Admin login fails → Verify admin table</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-2">Quick Links:</h3>
+                    <ul class="text-sm space-y-1">
+                        <li>📖 Read: README.md file</li>
+                        <li>🗄️ Database: database.sql</li>
+                        <li>⚙️ Config: config/db.php</li>
+                        <li>📧 Support: support@quranicportal.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col md:flex-row gap-4 mt-10 justify-center">
+            <a href="index.php" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg transition text-center">
+                Go to Portal →
+            </a>
+            <a href="admin/login.php" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-8 rounded-lg transition text-center">
+                Admin Login →
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-gray-400 py-8 px-4 border-t border-slate-700 mt-20">
+        <div class="max-w-6xl mx-auto text-center">
+            <p>&copy; 2026 Qur'anic Memorization Portal. Setup Guide.</p>
+            <p class="text-sm mt-2">All systems ready for production</p>
+        </div>
+    </footer>
+</body>
+</html>
